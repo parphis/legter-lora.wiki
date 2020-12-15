@@ -10,6 +10,8 @@
 
 [Pycom LORA osztály](https://docs.pycom.io/firmwareapi/pycom/network/lora/)
 
+[Pycom GPS](https://github.com/andrethemac/L76GLNSV4)
+
 ### Dragino
 [Dragino LoRa HAT C példakódok](https://github.com/dragino/rpi-lora-tranceiver)
 
